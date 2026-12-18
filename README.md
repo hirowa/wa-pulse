@@ -2,6 +2,8 @@
 
 A fast, portable Windows desktop application for analyzing WhatsApp chat exports—capable of parsing and exploring hundreds of thousands of messages in milliseconds. Built with **Rust**, **Tauri v2**, **React**, **TypeScript**, and **Apache ECharts**.
 
+![WA Pulse Screenshot](docs/screenshot.png)
+
 ## Features
 
 - **Ultra-Fast Parsing & Multi-Chat Workspace**: SIMD newline scanning (`memchr`) and multi-threaded processing (`rayon`) for `.txt` and `.zip` WhatsApp exports (Android & iOS, 12h/24h, `MM/DD` & `DD/MM`, multi-line messages).
