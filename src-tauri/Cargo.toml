@@ -1,0 +1,43 @@
+[package]
+name = "wa-pulse"
+version = "0.1.0"
+description = "WA Pulse — Ultra-fast portable WhatsApp Chat Analyzer"
+authors = ["HiroWa"]
+license = "MIT"
+edition = "2021"
+rust-version = "1.77"
+
+[lib]
+name = "app_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "=2.2.0" }
+
+[dependencies]
+serde_json = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+log = "0.4"
+tauri = { version = "=2.5.1" }
+tauri-plugin-log = "=2.4.0"
+tauri-plugin-dialog = "=2.2.2"
+tauri-plugin-fs = "=2.3.0"
+rayon = "1.10"
+memchr = "2.7"
+chrono = { version = "0.4", features = ["serde"] }
+emojis = "0.6"
+regex = "1.11"
+zip = { version = "2.2", default-features = false, features = ["deflate"] }
+unicode-segmentation = "1.12"
+ahash = "0.8"
+ort = { version = "=2.0.0-rc.9", default-features = false, features = ["ndarray", "directml", "load-dynamic"] }
+tokenizers = { version = "0.21", default-features = false, features = ["fancy-regex"] }
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "stream"] }
+futures-util = "0.3"
+dirs = "6.0"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true
