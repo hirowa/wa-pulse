@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  :root.light {
+    color-scheme: light;
+  }
+
+  body {
+    margin: 0;
+    background-color: #090d12;
+    color: #e6edf3;
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow: hidden;
+  }
+
+  :root.light body {
+    background-color: #f3f6fa;
+    color: #0f172a;
+  }
+}
+
+/* Light mode surface & text adaptations */
+:root.light .bg-\[\#090d12\] {
+  background-color: #f3f6fa !important;
+}
+:root.light .bg-\[\#0b1017\],
+:root.light .bg-\[\#0b1118\] {
+  background-color: #ffffff !important;
+}
+:root.light .bg-\[\#0f1620\] {
+  background-color: #ffffff !important;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+}
+:root.light .bg-\[\#111923\] {
+  background-color: #f8fafc !important;
+}
+:root.light .border-slate-800,
+:root.light .border-slate-800\/80,
+:root.light .border-slate-800\/70,
+:root.light .border-slate-700 {
+  border-color: #e2e8f0 !important;
+}
+:root.light .divide-slate-800\/60 > :not(:last-child) {
+  border-color: #e2e8f0 !important;
+}
+:root.light .text-slate-100,
+:root.light .text-slate-200 {
+  color: #0f172a !important;
+}
+:root.light .text-slate-300 {
+  color: #334155 !important;
+}
+:root.light .text-slate-400 {
+  color: #64748b !important;
+}
+:root.light .text-emerald-200 {
+  color: #065f46 !important;
+}
+:root.light .text-emerald-300,
+:root.light .text-emerald-400 {
+  color: #059669 !important;
+}
+:root.light .text-sky-300,
+:root.light .text-sky-400 {
+  color: #0284c7 !important;
+}
+:root.light .text-amber-300,
+:root.light .text-amber-400 {
+  color: #d97706 !important;
+}
+:root.light .text-violet-300,
+:root.light .text-violet-400 {
+  color: #7c3aed !important;
+}
+:root.light .text-rose-300,
+:root.light .text-rose-400 {
+  color: #e11d48 !important;
+}
+:root.light .bg-emerald-600 .text-white,
+:root.light .bg-emerald-600 {
+  color: #ffffff !important;
+}
+:root.light h1.text-white,
+:root.light h2.text-white {
+  color: #0f172a !important;
+}
+:root.light .wrapped-hero h2.text-white,
+:root.light .wrapped-hero p.text-white {
+  color: #ffffff !important;
+}
+:root.light .hover\:bg-slate-800\/30:hover,
+:root.light .hover\:bg-slate-800\/40:hover,
+:root.light .hover\:bg-slate-800\/50:hover {
+  background-color: #f1f5f9 !important;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.28);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.45);
+}
